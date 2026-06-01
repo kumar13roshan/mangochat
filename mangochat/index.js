@@ -10,7 +10,7 @@ program
   .description('Secure 1-to-1 Real-time Terminal Chat')
   .version('1.0.0')
   .option('-u, --username <name>', 'Your chat username')
-  .option('-s, --server <url>', 'MangoChat Server URL', 'https://mangochat-backend.onrender.com')
+  .option('-s, --server <url>', 'MangoChat Server URL', 'https://mangochat-1252.onrender.com')
   .parse(process.argv);
 
 const options = program.opts();
