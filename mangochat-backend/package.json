@@ -1,0 +1,18 @@
+{
+  "name": "mangochat-backend",
+  "version": "1.0.0",
+  "description": "MangoChat Backend - Secure 1-to-1 Real-time Terminal WebSocket Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "ws": "^8.18.0"
+  }
+}

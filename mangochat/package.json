@@ -1,0 +1,29 @@
+{
+  "name": "mangochat",
+  "version": "1.0.0",
+  "description": "MangoChat CLI - Secure 1-to-1 Real-time Terminal Chat",
+  "main": "index.js",
+  "bin": {
+    "mangochat": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "chat",
+    "terminal",
+    "websocket",
+    "realtime",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "picocolors": "^1.1.1",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
